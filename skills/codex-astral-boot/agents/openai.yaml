@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Astral"
+  short_description: "Install a 72-second cinematic Codex desktop intro"
+  default_prompt: "Use $codex-astral-boot to install the Astral 120 fps desktop shortcut and verify it."

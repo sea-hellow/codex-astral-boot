@@ -4,12 +4,121 @@
     "1440p120": {
       "name": "astral-vi-1440p120.mp4",
       "bytes": 1041645697,
-      "sha256": "12fb2a11b0d619a12341ceb959bbf06398f0f4d5371da5540b34c6ec016663bd"
+      "sha256": "12fb2a11b0d619a12341ceb959bbf06398f0f4d5371da5540b34c6ec016663bd",
+      "parts": [
+        {
+          "name": "astral-vi-1440p120.mp4.001",
+          "bytes": 83886080,
+          "sha256": "aabc3dde62c5a03f35b164bcf37e78f0a7e3803dcd0e295fe82ebe9a9046381f"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.002",
+          "bytes": 83886080,
+          "sha256": "6421a3bd3872d13aae50b8530d32ca1cfd009d8eac84383c30bcd07be958b13b"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.003",
+          "bytes": 83886080,
+          "sha256": "dd0b58b9c19ef723d5d9c3da358366dbce790d820214f13a52e5cc0288278b8f"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.004",
+          "bytes": 83886080,
+          "sha256": "44e056b6970d3f90ca4b1ea039f8b3ad84eb5d77d047906ee2ee0bfd595317e2"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.005",
+          "bytes": 83886080,
+          "sha256": "6250b1c940e050f9bf04ab4919051ba1408c2af9455f7443c87750af6efed9fa"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.006",
+          "bytes": 83886080,
+          "sha256": "214075ac016ff88c0666d0ac9f0504664012d29c7f94d0cdcd0e3e37e1b7bd26"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.007",
+          "bytes": 83886080,
+          "sha256": "ade880962840ee049677948897292b48223f13c38381629770478c428dceb6ac"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.008",
+          "bytes": 83886080,
+          "sha256": "18ceafc81b2a29a0872a9b03bebbf55cb22edb8d55f2343f52593dd368ab9710"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.009",
+          "bytes": 83886080,
+          "sha256": "85ca159ca1e41fe00fa9d9291e6a5345f2122e835a5b43c57e8f3b7b82ac7c3a"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.010",
+          "bytes": 83886080,
+          "sha256": "a987c825922c997ab72eae76d3d610da008ff66506b065649a0b34921d99474b"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.011",
+          "bytes": 83886080,
+          "sha256": "02623082da1e20be84cb2821e32664dd912f0ffd1c848ce704e45b89ca70a8b5"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.012",
+          "bytes": 83886080,
+          "sha256": "775a2c8c5996409b7043129b2dd10e7c756f79e5e35b131e07d62a434cab67a0"
+        },
+        {
+          "name": "astral-vi-1440p120.mp4.013",
+          "bytes": 35012737,
+          "sha256": "0f800ff3b556242c8c49709b793cca2db32beeadcb39e6e69f81f9263aa8cc3e"
+        }
+      ]
     },
     "1440p60": {
       "name": "astral-vi-1440p60.mp4",
       "bytes": 670625097,
-      "sha256": "a2f821c42d00301f6e526e33aec46012165582c3f654dd7b2ffc56e3fa6c0d78"
+      "sha256": "a2f821c42d00301f6e526e33aec46012165582c3f654dd7b2ffc56e3fa6c0d78",
+      "parts": [
+        {
+          "name": "astral-vi-1440p60.mp4.001",
+          "bytes": 83886080,
+          "sha256": "b28614fc8eca50d6cc40bd47af007a99f5cf4f30f5877dffae6a0cd80c5041ee"
+        },
+        {
+          "name": "astral-vi-1440p60.mp4.002",
+          "bytes": 83886080,
+          "sha256": "64cbf0e7755d49b7488a4078d511e4ea848053f939fee5c8d1a53f9c80b3820f"
+        },
+        {
+          "name": "astral-vi-1440p60.mp4.003",
+          "bytes": 83886080,
+          "sha256": "4ad8af7819bf1e09c20f00842ae0c7b96760a3df5fdb0e45a918e21c39171051"
+        },
+        {
+          "name": "astral-vi-1440p60.mp4.004",
+          "bytes": 83886080,
+          "sha256": "78bc5c5a308eef087739ccfc1b806b83470b1b1e85f967ad5a34cfc5f6c791cb"
+        },
+        {
+          "name": "astral-vi-1440p60.mp4.005",
+          "bytes": 83886080,
+          "sha256": "5f7a82e86442952a10410d464b3ee9d78c2f67e9b164289cd3c94eb415d7543b"
+        },
+        {
+          "name": "astral-vi-1440p60.mp4.006",
+          "bytes": 83886080,
+          "sha256": "01b8612e643b4993c88b33f924d0298fe1965675aac4b33f1345a57fcecbd805"
+        },
+        {
+          "name": "astral-vi-1440p60.mp4.007",
+          "bytes": 83886080,
+          "sha256": "a6f0796af8c7f5718a33919d8cca3de086d15f8e8e28f44d2b81df64e45a41e1"
+        },
+        {
+          "name": "astral-vi-1440p60.mp4.008",
+          "bytes": 83422537,
+          "sha256": "4fcffa10bf61671960e607ac639c97522873f6e066d896f9a640c8acd0a37099"
+        }
+      ]
     },
     "720p120": {
       "name": "astral-vi-720p120.mp4",

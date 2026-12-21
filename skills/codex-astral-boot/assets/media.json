@@ -1,0 +1,25 @@
+{
+  "release": "v1.0.0",
+  "editions": {
+    "1440p120": {
+      "name": "astral-vi-1440p120.mp4",
+      "bytes": 1041645697,
+      "sha256": "12fb2a11b0d619a12341ceb959bbf06398f0f4d5371da5540b34c6ec016663bd"
+    },
+    "1440p60": {
+      "name": "astral-vi-1440p60.mp4",
+      "bytes": 670625097,
+      "sha256": "a2f821c42d00301f6e526e33aec46012165582c3f654dd7b2ffc56e3fa6c0d78"
+    },
+    "720p120": {
+      "name": "astral-vi-720p120.mp4",
+      "bytes": 93961838,
+      "sha256": "cf5b84b04b134384189e247b41d815cadc821cb55586c8601f5893db51ef06f4"
+    },
+    "720p60": {
+      "name": "astral-vi-720p60.mp4",
+      "bytes": 72778613,
+      "sha256": "cbf2910cc3049d67a2170c2b24836ce3543d7cf38fb77c8d510985f0f4c0b56f"
+    }
+  }
+}

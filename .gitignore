@@ -1,0 +1,15 @@
+*.mp4
+*.part
+*.zip
+*.exe
+*.ico
+*.pdb
+*.lnk
+*.log
+*.pyc
+__pycache__/
+logs/
+.cache/
+.DS_Store
+Thumbs.db
+.env*
